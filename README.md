@@ -145,3 +145,15 @@ npm run build
   <p><strong>SITE DEVELOPED BY: Sam Pangilinan · © 2026</strong></p>
   <p><a href="https://www.zeticuz.xyz/">Explore Developer Portfolio &amp; Projects ↗</a></p>
 </div>
+
+---
+
+## ⭐ Star History
+
+<a href="https://star-history.com/#ZETIC7Z/Barangay-Online-E-Governance-Portal&Date">
+ <picture>
+   <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/Barangay-Online-E-Governance-Portal&type=Date&theme=dark" />
+   <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=ZETIC7Z/Barangay-Online-E-Governance-Portal&type=Date" />
+   <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=ZETIC7Z/Barangay-Online-E-Governance-Portal&type=Date" />
+ </picture>
+</a>
